@@ -1,0 +1,7 @@
+django
+python-dotenv
+djangorestframework
+redis
+psycopg2-binary 
+djangorestframework
+djangorestframework-simplejwt
